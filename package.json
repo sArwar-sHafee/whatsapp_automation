@@ -1,0 +1,23 @@
+{
+  "name": "whatsapp-automation",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Event-triggered WhatsApp Business messaging with Baileys",
+  "main": "src/index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node src/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.7",
+    "dotenv": "^16.4.5",
+    "fastify": "^4.28.1",
+    "link-preview-js": "^3.0.5",
+    "pino": "^9.4.0",
+    "qrcode-terminal": "^0.12.0"
+  }
+}
